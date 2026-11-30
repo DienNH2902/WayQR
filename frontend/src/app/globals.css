@@ -1,0 +1,179 @@
+@import 'tailwindcss';
+
+/* Màu theo token — giao diện sáng/tối chỉ cần đổi biến. Độ tương phản chữ/nền ≥ 4.5:1. */
+:root {
+  color-scheme: light;
+  --bg: #f3f6fb;
+  --surface: #ffffff;
+  --surface-2: #eef2f8;
+  --fg: #0d1526;
+  --muted: #55627a;
+  --border: #dbe2ee;
+  --brand: #0b63d1;
+  --brand-strong: #084ea6;
+  --brand-fg: #ffffff;
+  --brand-soft: #e6f0fe;
+  --accent: #f97316;
+  --accent-soft: #fff1e6;
+  --danger: #c62828;
+  --danger-soft: #fdecec;
+  --warn: #a65b00;
+  --warn-soft: #fff4dc;
+  --ok: #12803c;
+  --ok-soft: #e4f6ea;
+  --route: #0b63d1;
+  --shadow: 0 1px 2px rgb(13 21 38 / 0.06), 0 8px 24px -12px rgb(13 21 38 / 0.18);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0a1120;
+    --surface: #111a2e;
+    --surface-2: #18243d;
+    --fg: #eaf0fa;
+    --muted: #9fb0cc;
+    --border: #243250;
+    --brand: #4c9dff;
+    --brand-strong: #7db7ff;
+    --brand-fg: #04121f;
+    --brand-soft: #132c4d;
+    --accent: #fb923c;
+    --accent-soft: #3a2310;
+    --danger: #f87171;
+    --danger-soft: #3a1616;
+    --warn: #fbbf24;
+    --warn-soft: #3a2a0c;
+    --ok: #4ade80;
+    --ok-soft: #0f2e1b;
+    --route: #2f7cf6;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-fg: var(--brand-fg);
+  --color-brand-soft: var(--brand-soft);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --shadow-card: var(--shadow);
+  --font-sans: var(--font-be-vietnam), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Chế độ chữ to cho người lớn tuổi. */
+html[data-text-size='large'] {
+  font-size: 118.75%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+}
+
+/*
+ * Mọi thứ bấm được đều hiện con trỏ bàn tay (Tailwind 4 mặc định để con trỏ mũi tên cho <button>).
+ * Đặt trong @layer base để class tiện ích (vd. cursor-grab của bản đồ) vẫn ghi đè được.
+ */
+@layer base {
+  button:not(:disabled),
+  [role='button'],
+  [role='option'],
+  [role='radio'],
+  a[href],
+  summary,
+  select:not(:disabled),
+  label:has(> input[type='checkbox']),
+  label:has(> input[type='radio']),
+  label:has(> input[type='file']),
+  label[for],
+  input[type='checkbox']:not(:disabled),
+  input[type='radio']:not(:disabled),
+  input[type='file']:not(:disabled) {
+    cursor: pointer;
+  }
+  button:disabled,
+  select:disabled,
+  input:disabled {
+    cursor: not-allowed;
+  }
+}
+
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 2px;
+}
+
+/* Chừa chỗ cho thanh điều hướng/vuốt của iPhone. */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+/* Vòng sáng "Bạn đang ở đây" trên bản đồ. */
+@keyframes wayqr-pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+.you-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wayqr-pulse 1.8s ease-out infinite;
+}
+
+/* Đường đi tiếp theo chạy nhẹ để chỉ hướng. */
+@keyframes wayqr-dash {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+.route-flow {
+  animation: wayqr-dash 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: #000;
+  }
+}

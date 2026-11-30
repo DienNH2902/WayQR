@@ -1,0 +1,22 @@
+{
+  "buildings": [
+    {
+      "slug": "aeon-mall",
+      "name": {
+        "vi": "AEON Mall",
+        "en": "AEON Mall"
+      }
+    }
+  ],
+  "qr": {
+    "AEON1A": "aeon-mall",
+    "AEON1B": "aeon-mall",
+    "AEON1C": "aeon-mall",
+    "AEON1E": "aeon-mall",
+    "AEON1I": "aeon-mall",
+    "AEON2T": "aeon-mall",
+    "AEON3T": "aeon-mall",
+    "AEON4T": "aeon-mall",
+    "AEON5T": "aeon-mall"
+  }
+}

@@ -1,0 +1,25 @@
+# Phụ thuộc & bản build
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+certificates/
+# Góp ý của khách lưu cục bộ khi chạy dev không có backend
+.data/
+
+# Biến môi trường (bí mật) — chỉ commit file .example
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Cấu hình cá nhân của Claude Code
+.claude/settings.local.json
+
+# Hệ điều hành / log
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*

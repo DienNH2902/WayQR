@@ -1,0 +1,5257 @@
+{
+  "schemaVersion": 1,
+  "slug": "aeon-mall",
+  "name": {
+    "vi": "AEON Mall",
+    "en": "AEON Mall"
+  },
+  "version": 1,
+  "updatedAt": "2026-11-25T06:45:08.706Z",
+  "floors": [
+    {
+      "id": "f1",
+      "level": 1,
+      "name": {
+        "vi": "Tầng 1",
+        "en": "Floor 1"
+      },
+      "shortName": "1F",
+      "image": {
+        "src": "/maps/aeon-mall/floor-1.jpg",
+        "displaySrc": "/maps/aeon-mall/floor-1@2x.webp",
+        "width": 1536,
+        "height": 647
+      },
+      "metersPerPixel": 0.26,
+      "walkable": {
+        "cellSize": 2,
+        "cols": 768,
+        "rows": 323,
+        "rle": "jKsGDFsFCAR5BwgI+AMMWwUIBHkHCAj4AwleBQgEeQcICPgDCV4FCAR5BwgI+AMIXwUIBHkHCAj4AwxbBQgEeQcICPgDDFsFCAR5BwgI+AMMWwUIBHkHCAj4AwxbBQgEeQcICPgDECgYFxF5I+wDECgYFxF5I+wDECgYFxF5I+wDECgEKxF5I+wDECgELBB5E/wDECgELBB5Ev0DECgELBB5Ev0DECgELBB5Ef4DEiYELBB5D4AEEiYELBB5D4UEDSYELBB5D4cECyYELBB5D4gECiYFKhR2D4gECyQHKRR1EIgEDCIJJRh0EIgEDCIKIBwIBEwaAgMBDIgEhQFCMYgEiAE8NIgEiAE8NIgEiAE8NIgECBcCCmVDJYgECCRpIhEFAwMliAQIJGseEwcpiAQIJCwEGAQcAgoFAQYKAgsRJIgECCQMCgIUBAQJBAMNEAUxEQEIAxAIiAQIJAwgBwQFEQMDCQECCDAQAggDEQeIBAgkCiIJGAUFBQQEAzUIBRwHiAQIJAoiDRQFAgIIBgQ4BAUbCIgECCQIJBAYGgMLFgEBAQERHQiIBAgkByUQGBoDC0gIiAQIJAclEBgbAwpICIgECCQEKBAYGwQJSAiIBAgkBCwMJBEDBEwIiAQIJAQsDCMSAwRMCIgECCQELAwjEgMETAiIBAgkBCwMJBAEBEwIiAQIJAQsDCEUUwiIBAgkBCwMIRRTCIgECCQELAwhFFMIiAQIJAQsDCITUwiIBAgkBCwMHRdUCIgECCQELAwcGFQIiAQIJAQsDBwYVAiIBAgkBCwMHBhUCIgECCQELAwYHAIKRgmJBAgkBCwMGBwCCkUKAgKFBAgkBCwMGBwCCkULAQKFBAgkBCwMGBwECEULAQKFBAgkCCQQCEwxBAUCAQKFBAgkCCQOChABCgEwMQQFAgEChQQIJAgkDQsQAQIGAgEwMQQEAwEChQQIJAgkCgUDBhADBgMwMQMDBQEChQQIJAwNAgEICAgDCgQMAwwBEwwGAgQ5BwEChQQIJAwMDAgEBQ4FBgMjDAYICigMAQKFBAgkDAwMBAIGAwEQAQMJGgEEBgYCGhcdAQKFBAgkDAwMBA8BCAEDAQsBGRUZDQQEHwEChQQIJGQCAhYDAQEIBQE7AQKFBAgkaBYEDjwBAYYEDAwEEGQFARQCAQEQAQE4AQGGBAwMBBBiAQEaAgEBFDYBAYYEhAEBAwEBCwEUBBowiASEAREBFAQaMIgEgAEVARQEGjCIBHAlARQEGjCoBANyARQENAq0BAOKAQE0CrQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8EBCLQEA8ABCbQEBIcBAjUKpAQOAQUBC3sCNAukBCwECWIFMAykBDliKQwMpAQ5YikMDL8FKQwMyAUEFAgMDMgFBBQIDAzIBQQUCAwOxgUEFAgMD90FI90FI90FI90FI/EFBAQH8QUEBAfxBQQEB/EFBAQH/QUD/AUE/AUE+QUH+QUEAQL5BQQBAv2gAw=="
+      },
+      "edits": [
+        {
+          "t": "block",
+          "x": 1000,
+          "y": 560
+        },
+        {
+          "t": "fill",
+          "x": 300,
+          "y": 400
+        },
+        {
+          "t": "fill",
+          "x": 790,
+          "y": 300
+        },
+        {
+          "t": "fill",
+          "x": 600,
+          "y": 365
+        },
+        {
+          "t": "fill",
+          "x": 760,
+          "y": 450
+        },
+        {
+          "t": "fill",
+          "x": 619,
+          "y": 386
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            595,
+            335,
+            715,
+            338
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            625,
+            402,
+            670,
+            402
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            645,
+            383,
+            645,
+            412
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            785,
+            328,
+            785,
+            356
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            575,
+            405,
+            600,
+            385
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            585,
+            410,
+            650,
+            410
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            795,
+            385,
+            780,
+            425
+          ]
+        }
+      ],
+      "pois": [
+        {
+          "id": "f1-p001",
+          "name": {
+            "vi": "UNIQLO"
+          },
+          "aliases": [
+            "uniqlo",
+            "quan ao"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 270,
+            "y": 330
+          },
+          "bbox": [
+            134,
+            270,
+            288,
+            444
+          ],
+          "logoBox": [
+            172,
+            338,
+            248,
+            400
+          ],
+          "access": {
+            "x": 281,
+            "y": 307
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p002",
+          "name": {
+            "vi": "Phúc Long"
+          },
+          "aliases": [
+            "tra",
+            "ca phe"
+          ],
+          "category": "food",
+          "point": {
+            "x": 354,
+            "y": 305
+          },
+          "bbox": [
+            352,
+            304,
+            354,
+            305
+          ],
+          "access": {
+            "x": 353,
+            "y": 321
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p003",
+          "name": {
+            "vi": "Highlands Coffee"
+          },
+          "aliases": [
+            "highland",
+            "cafe",
+            "ca phe"
+          ],
+          "category": "food",
+          "point": {
+            "x": 444,
+            "y": 305
+          },
+          "bbox": [
+            444,
+            305,
+            444,
+            306
+          ],
+          "access": {
+            "x": 439,
+            "y": 293
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p004",
+          "name": {
+            "vi": "Starbucks"
+          },
+          "aliases": [
+            "cafe",
+            "ca phe"
+          ],
+          "category": "food",
+          "point": {
+            "x": 330,
+            "y": 365
+          },
+          "bbox": [
+            330,
+            365,
+            330,
+            365
+          ],
+          "access": {
+            "x": 311,
+            "y": 365
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p005",
+          "name": {
+            "vi": "PNJ"
+          },
+          "aliases": [
+            "trang suc",
+            "vang bac"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 371,
+            "y": 347
+          },
+          "bbox": [
+            370,
+            346,
+            371,
+            347
+          ],
+          "access": {
+            "x": 385,
+            "y": 347
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p006",
+          "name": {
+            "vi": "TGKC"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 362,
+            "y": 387
+          },
+          "bbox": [
+            362,
+            387,
+            362,
+            388
+          ],
+          "access": {
+            "x": 351,
+            "y": 405
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p007",
+          "name": {
+            "vi": "Zhou Liu Fu"
+          },
+          "aliases": [
+            "trang suc"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 410,
+            "y": 360
+          },
+          "bbox": [
+            409,
+            360,
+            410,
+            360
+          ],
+          "access": {
+            "x": 397,
+            "y": 349
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p008",
+          "name": {
+            "vi": "Quầy thông tin",
+            "en": "Information counter"
+          },
+          "aliases": [],
+          "category": "info",
+          "point": {
+            "x": 448,
+            "y": 356
+          },
+          "bbox": [
+            447,
+            355,
+            448,
+            356
+          ],
+          "access": {
+            "x": 447,
+            "y": 335
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p009",
+          "name": {
+            "vi": "Grand Hall"
+          },
+          "aliases": [],
+          "category": "event",
+          "point": {
+            "x": 530,
+            "y": 363
+          },
+          "bbox": [
+            530,
+            363,
+            532,
+            365
+          ],
+          "access": {
+            "x": 531,
+            "y": 385
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p010",
+          "name": {
+            "vi": "Joy Hall"
+          },
+          "aliases": [],
+          "category": "event",
+          "point": {
+            "x": 650,
+            "y": 363
+          },
+          "bbox": [
+            648,
+            362,
+            653,
+            367
+          ],
+          "access": {
+            "x": 649,
+            "y": 385
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p011",
+          "name": {
+            "vi": "Pedro"
+          },
+          "aliases": [
+            "giay",
+            "tui"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 549,
+            "y": 296
+          },
+          "bbox": [
+            548,
+            295,
+            549,
+            296
+          ],
+          "access": {
+            "x": 549,
+            "y": 319
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p012",
+          "name": {
+            "vi": "Charles & Keith"
+          },
+          "aliases": [
+            "giay",
+            "tui xach"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 602,
+            "y": 304
+          },
+          "bbox": [
+            601,
+            303,
+            602,
+            304
+          ],
+          "access": {
+            "x": 593,
+            "y": 331
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p013",
+          "name": {
+            "vi": "Lee"
+          },
+          "aliases": [
+            "jeans"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 646,
+            "y": 296
+          },
+          "bbox": [
+            646,
+            296,
+            646,
+            296
+          ],
+          "access": {
+            "x": 663,
+            "y": 331
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p014",
+          "name": {
+            "vi": "Gigi"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 681,
+            "y": 296
+          },
+          "bbox": [
+            680,
+            294,
+            681,
+            296
+          ],
+          "access": {
+            "x": 689,
+            "y": 323
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p015",
+          "name": {
+            "vi": "MLB"
+          },
+          "aliases": [
+            "mu",
+            "non"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 726,
+            "y": 296
+          },
+          "bbox": [
+            724,
+            294,
+            726,
+            296
+          ],
+          "access": {
+            "x": 725,
+            "y": 319
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p016",
+          "name": {
+            "vi": "Kinglomo"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 712,
+            "y": 336
+          },
+          "bbox": [
+            710,
+            336,
+            712,
+            337
+          ],
+          "access": {
+            "x": 711,
+            "y": 333
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p017",
+          "name": {
+            "vi": "AON Crocodile"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 703,
+            "y": 365
+          },
+          "bbox": [
+            703,
+            365,
+            703,
+            365
+          ],
+          "access": {
+            "x": 703,
+            "y": 345
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p018",
+          "name": {
+            "vi": "Gong Cha"
+          },
+          "aliases": [
+            "tra sua"
+          ],
+          "category": "food",
+          "point": {
+            "x": 746,
+            "y": 366
+          },
+          "bbox": [
+            746,
+            366,
+            746,
+            366
+          ],
+          "access": {
+            "x": 743,
+            "y": 339
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p019",
+          "name": {
+            "vi": "Watsons"
+          },
+          "aliases": [
+            "my pham",
+            "cham soc ca nhan"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 329,
+            "y": 434
+          },
+          "bbox": [
+            329,
+            433,
+            329,
+            434
+          ],
+          "access": {
+            "x": 329,
+            "y": 415
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p020",
+          "name": {
+            "vi": "Matsukiyo"
+          },
+          "aliases": [
+            "my pham",
+            "duoc pham"
+          ],
+          "category": "goods",
+          "point": {
+            "x": 403,
+            "y": 433
+          },
+          "bbox": [
+            402,
+            432,
+            403,
+            433
+          ],
+          "access": {
+            "x": 403,
+            "y": 415
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p021",
+          "name": {
+            "vi": "Adidas Concept Store"
+          },
+          "aliases": [
+            "adidas",
+            "giay the thao"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 486,
+            "y": 435
+          },
+          "bbox": [
+            486,
+            435,
+            486,
+            435
+          ],
+          "access": {
+            "x": 485,
+            "y": 415
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p022",
+          "name": {
+            "vi": "Levi's"
+          },
+          "aliases": [
+            "levis",
+            "jeans"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 545,
+            "y": 434
+          },
+          "bbox": [
+            545,
+            433,
+            546,
+            434
+          ],
+          "access": {
+            "x": 545,
+            "y": 413
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p023",
+          "name": {
+            "vi": "Owndays"
+          },
+          "aliases": [
+            "kinh mat",
+            "mat kinh"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 581,
+            "y": 430
+          },
+          "bbox": [
+            579,
+            430,
+            581,
+            430
+          ],
+          "access": {
+            "x": 571,
+            "y": 409
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p024",
+          "name": {
+            "vi": "Aldo"
+          },
+          "aliases": [
+            "giay"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 616,
+            "y": 432
+          },
+          "bbox": [
+            616,
+            431,
+            617,
+            433
+          ],
+          "access": {
+            "x": 637,
+            "y": 417
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p025",
+          "name": {
+            "vi": "Giordano"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 669,
+            "y": 433
+          },
+          "bbox": [
+            669,
+            432,
+            669,
+            434
+          ],
+          "access": {
+            "x": 677,
+            "y": 405
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p026",
+          "name": {
+            "vi": "Himalaya"
+          },
+          "aliases": [],
+          "category": "goods",
+          "point": {
+            "x": 703,
+            "y": 438
+          },
+          "bbox": [
+            701,
+            420,
+            712,
+            452
+          ],
+          "access": {
+            "x": 703,
+            "y": 415
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p027",
+          "name": {
+            "vi": "Megane Prince"
+          },
+          "aliases": [
+            "kinh mat",
+            "mat kinh"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 732,
+            "y": 437
+          },
+          "bbox": [
+            732,
+            437,
+            732,
+            437
+          ],
+          "access": {
+            "x": 753,
+            "y": 437
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p028",
+          "name": {
+            "vi": "Glam Beautique"
+          },
+          "aliases": [
+            "my pham"
+          ],
+          "category": "goods",
+          "point": {
+            "x": 813,
+            "y": 441
+          },
+          "bbox": [
+            812,
+            440,
+            813,
+            441
+          ],
+          "access": {
+            "x": 791,
+            "y": 415
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p029",
+          "name": {
+            "vi": "Siêu thị AEON",
+            "en": "AEON Supermarket"
+          },
+          "aliases": [
+            "aeon",
+            "sieu thi aeon"
+          ],
+          "category": "supermarket",
+          "point": {
+            "x": 830,
+            "y": 300
+          },
+          "bbox": [
+            794,
+            286,
+            832,
+            303
+          ],
+          "logoBox": [
+            878,
+            352,
+            1012,
+            404
+          ],
+          "access": {
+            "x": 829,
+            "y": 295
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p030",
+          "name": {
+            "vi": "Phòng y tế",
+            "en": "Health station"
+          },
+          "aliases": [],
+          "category": "health",
+          "point": {
+            "x": 418,
+            "y": 456
+          },
+          "bbox": [
+            417,
+            455,
+            418,
+            456
+          ],
+          "access": {
+            "x": 415,
+            "y": 465
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p031",
+          "name": {
+            "vi": "Nhà vệ sinh",
+            "en": "Toilet"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 663,
+            "y": 494
+          },
+          "bbox": [
+            663,
+            494,
+            663,
+            494
+          ],
+          "access": {
+            "x": 663,
+            "y": 479
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p032",
+          "name": {
+            "vi": "ATM"
+          },
+          "aliases": [],
+          "category": "atm",
+          "point": {
+            "x": 731,
+            "y": 470
+          },
+          "bbox": [
+            731,
+            470,
+            732,
+            471
+          ],
+          "access": {
+            "x": 731,
+            "y": 481
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p033",
+          "name": {
+            "vi": "Cửa A",
+            "en": "Entrance A"
+          },
+          "aliases": [
+            "cong a",
+            "loi vao a"
+          ],
+          "category": "entrance",
+          "point": {
+            "x": 505,
+            "y": 288
+          },
+          "bbox": [
+            493,
+            276,
+            517,
+            300
+          ],
+          "access": {
+            "x": 505,
+            "y": 289
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p034",
+          "name": {
+            "vi": "Cửa B",
+            "en": "Entrance B"
+          },
+          "aliases": [
+            "cong b",
+            "loi ra"
+          ],
+          "category": "entrance",
+          "point": {
+            "x": 784,
+            "y": 288
+          },
+          "bbox": [
+            772,
+            276,
+            796,
+            300
+          ],
+          "access": {
+            "x": 785,
+            "y": 289
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p035",
+          "name": {
+            "vi": "Cửa C",
+            "en": "Entrance C"
+          },
+          "aliases": [
+            "cong c"
+          ],
+          "category": "entrance",
+          "point": {
+            "x": 755,
+            "y": 486
+          },
+          "bbox": [
+            743,
+            474,
+            767,
+            498
+          ],
+          "access": {
+            "x": 755,
+            "y": 487
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f1-p036",
+          "name": {
+            "vi": "Cửa E",
+            "en": "Entrance E"
+          },
+          "aliases": [
+            "cong e",
+            "loi vao"
+          ],
+          "category": "entrance",
+          "point": {
+            "x": 307,
+            "y": 288
+          },
+          "bbox": [
+            295,
+            276,
+            319,
+            300
+          ],
+          "access": {
+            "x": 307,
+            "y": 289
+          },
+          "landmark": false,
+          "review": "approved"
+        }
+      ],
+      "connectors": [
+        {
+          "id": "f1-c1",
+          "kind": "elevator",
+          "point": {
+            "x": 417,
+            "y": 276
+          },
+          "access": {
+            "x": 417,
+            "y": 289
+          },
+          "groupId": "TM1",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f1-c2",
+          "kind": "elevator",
+          "point": {
+            "x": 821,
+            "y": 276
+          },
+          "access": {
+            "x": 821,
+            "y": 289
+          },
+          "groupId": "TM2",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f1-c3",
+          "kind": "elevator",
+          "point": {
+            "x": 716,
+            "y": 498
+          },
+          "access": {
+            "x": 715,
+            "y": 487
+          },
+          "groupId": "TM3",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f1-c4",
+          "kind": "escalator",
+          "point": {
+            "x": 423,
+            "y": 381
+          },
+          "access": {
+            "x": 435,
+            "y": 393
+          },
+          "groupId": null,
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f1-c5",
+          "kind": "escalator",
+          "point": {
+            "x": 463,
+            "y": 381
+          },
+          "access": {
+            "x": 455,
+            "y": 393
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f2",
+            "connectorId": "f2-c5"
+          }
+        },
+        {
+          "id": "f1-c6",
+          "kind": "escalator",
+          "point": {
+            "x": 757,
+            "y": 348
+          },
+          "access": {
+            "x": 757,
+            "y": 335
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f2",
+            "connectorId": "f2-c6"
+          }
+        },
+        {
+          "id": "f1-c7",
+          "kind": "travelator",
+          "point": {
+            "x": 702,
+            "y": 385
+          },
+          "access": {
+            "x": 701,
+            "y": 401
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f2",
+            "connectorId": "f2-c7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "level": 2,
+      "name": {
+        "vi": "Tầng 2",
+        "en": "Floor 2"
+      },
+      "shortName": "2F",
+      "image": {
+        "src": "/maps/aeon-mall/floor-2.jpg",
+        "displaySrc": "/maps/aeon-mall/floor-2@2x.webp",
+        "width": 2000,
+        "height": 842
+      },
+      "metersPerPixel": 0.2,
+      "walkable": {
+        "cellSize": 2,
+        "cols": 1000,
+        "rows": 421,
+        "rle": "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"
+      },
+      "edits": [
+        {
+          "t": "fill",
+          "x": 600,
+          "y": 368
+        },
+        {
+          "t": "fill",
+          "x": 465,
+          "y": 430
+        },
+        {
+          "t": "fill",
+          "x": 650,
+          "y": 487
+        },
+        {
+          "t": "fill",
+          "x": 450,
+          "y": 540
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            735,
+            372,
+            795,
+            372
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            755,
+            487,
+            825,
+            487
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 8,
+          "pts": [
+            520,
+            372,
+            595,
+            372
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 5,
+          "pts": [
+            520,
+            359,
+            600,
+            359
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 7,
+          "pts": [
+            640,
+            484,
+            830,
+            484
+          ]
+        },
+        {
+          "t": "brush",
+          "r": 6,
+          "pts": [
+            895,
+            490,
+            940,
+            492
+          ]
+        }
+      ],
+      "pois": [
+        {
+          "id": "f2-p001",
+          "name": {
+            "vi": "H&M"
+          },
+          "aliases": [
+            "hm",
+            "h m",
+            "quan ao"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 440,
+            "y": 360
+          },
+          "bbox": [
+            112,
+            292,
+            488,
+            465
+          ],
+          "logoBox": [
+            150,
+            330,
+            275,
+            418
+          ],
+          "access": {
+            "x": 467,
+            "y": 373
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p002",
+          "name": {
+            "vi": "Kohnan"
+          },
+          "aliases": [
+            "do gia dung"
+          ],
+          "category": "goods",
+          "point": {
+            "x": 420,
+            "y": 520
+          },
+          "bbox": [
+            111,
+            436,
+            469,
+            620
+          ],
+          "logoBox": [
+            170,
+            482,
+            256,
+            568
+          ],
+          "access": {
+            "x": 429,
+            "y": 523
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p003",
+          "name": {
+            "vi": "Opatra"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 516,
+            "y": 333
+          },
+          "bbox": [
+            516,
+            333,
+            516,
+            333
+          ],
+          "access": {
+            "x": 531,
+            "y": 339
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p004",
+          "name": {
+            "vi": "USPA"
+          },
+          "aliases": [
+            "us polo"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 560,
+            "y": 335
+          },
+          "bbox": [
+            560,
+            335,
+            560,
+            335
+          ],
+          "access": {
+            "x": 557,
+            "y": 357
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p005",
+          "name": {
+            "vi": "Fila"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 604,
+            "y": 335
+          },
+          "bbox": [
+            604,
+            333,
+            605,
+            335
+          ],
+          "access": {
+            "x": 603,
+            "y": 363
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p006",
+          "name": {
+            "vi": "Skechers"
+          },
+          "aliases": [
+            "giay"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 658,
+            "y": 335
+          },
+          "bbox": [
+            658,
+            334,
+            658,
+            336
+          ],
+          "access": {
+            "x": 637,
+            "y": 359
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p007",
+          "name": {
+            "vi": "Flying Tiger"
+          },
+          "aliases": [
+            "flying tiger copenhagen"
+          ],
+          "category": "goods",
+          "point": {
+            "x": 744,
+            "y": 335
+          },
+          "bbox": [
+            742,
+            333,
+            744,
+            335
+          ],
+          "access": {
+            "x": 735,
+            "y": 365
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p008",
+          "name": {
+            "vi": "Xtep"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 858,
+            "y": 335
+          },
+          "bbox": [
+            858,
+            334,
+            858,
+            335
+          ],
+          "access": {
+            "x": 857,
+            "y": 359
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p009",
+          "name": {
+            "vi": "Decathlon"
+          },
+          "aliases": [
+            "the thao",
+            "do the thao"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 956,
+            "y": 335
+          },
+          "bbox": [
+            956,
+            333,
+            956,
+            335
+          ],
+          "access": {
+            "x": 955,
+            "y": 359
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p010",
+          "name": {
+            "vi": "New Balance"
+          },
+          "aliases": [
+            "giay"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 1032,
+            "y": 342
+          },
+          "bbox": [
+            1032,
+            342,
+            1033,
+            342
+          ],
+          "access": {
+            "x": 1033,
+            "y": 361
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p011",
+          "name": {
+            "vi": "Crocs"
+          },
+          "aliases": [
+            "dep",
+            "giay"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 1083,
+            "y": 342
+          },
+          "bbox": [
+            1083,
+            341,
+            1085,
+            343
+          ],
+          "access": {
+            "x": 1083,
+            "y": 359
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p012",
+          "name": {
+            "vi": "Swensen's"
+          },
+          "aliases": [
+            "kem",
+            "swensens"
+          ],
+          "category": "food",
+          "point": {
+            "x": 1067,
+            "y": 385
+          },
+          "bbox": [
+            1066,
+            382,
+            1067,
+            385
+          ],
+          "access": {
+            "x": 1067,
+            "y": 369
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p013",
+          "name": {
+            "vi": "Xing Fu Tang"
+          },
+          "aliases": [
+            "tra sua"
+          ],
+          "category": "food",
+          "point": {
+            "x": 1068,
+            "y": 458
+          },
+          "bbox": [
+            1036,
+            424,
+            1094,
+            472
+          ],
+          "access": {
+            "x": 1043,
+            "y": 445
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p014",
+          "name": {
+            "vi": "SJC"
+          },
+          "aliases": [
+            "vang",
+            "trang suc"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 767,
+            "y": 395
+          },
+          "bbox": [
+            767,
+            395,
+            767,
+            395
+          ],
+          "access": {
+            "x": 773,
+            "y": 389
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p015",
+          "name": {
+            "vi": "Dear Rosé"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 810,
+            "y": 425
+          },
+          "bbox": [
+            808,
+            425,
+            810,
+            425
+          ],
+          "access": {
+            "x": 797,
+            "y": 425
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p016",
+          "name": {
+            "vi": "Tân Tân Watch"
+          },
+          "aliases": [
+            "dong ho"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 876,
+            "y": 381
+          },
+          "bbox": [
+            876,
+            380,
+            876,
+            381
+          ],
+          "access": {
+            "x": 875,
+            "y": 373
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p017",
+          "name": {
+            "vi": "Kume"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 663,
+            "y": 471
+          },
+          "bbox": [
+            663,
+            470,
+            663,
+            473
+          ],
+          "access": {
+            "x": 663,
+            "y": 479
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p018",
+          "name": {
+            "vi": "Chako Lab"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 735,
+            "y": 471
+          },
+          "bbox": [
+            734,
+            470,
+            735,
+            471
+          ],
+          "access": {
+            "x": 735,
+            "y": 479
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p019",
+          "name": {
+            "vi": "Workshop JP"
+          },
+          "aliases": [],
+          "category": "service",
+          "point": {
+            "x": 795,
+            "y": 467
+          },
+          "bbox": [
+            795,
+            467,
+            795,
+            467
+          ],
+          "access": {
+            "x": 795,
+            "y": 479
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p020",
+          "name": {
+            "vi": "Joven (ki-ốt)",
+            "en": "Joven (kiosk)"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 858,
+            "y": 469
+          },
+          "bbox": [
+            858,
+            469,
+            858,
+            469
+          ],
+          "access": {
+            "x": 857,
+            "y": 481
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p021",
+          "name": {
+            "vi": "Stardust Hana"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 977,
+            "y": 471
+          },
+          "bbox": [
+            967,
+            471,
+            984,
+            473
+          ],
+          "access": {
+            "x": 985,
+            "y": 481
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p022",
+          "name": {
+            "vi": "Lemino"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 514,
+            "y": 529
+          },
+          "bbox": [
+            514,
+            528,
+            514,
+            531
+          ],
+          "access": {
+            "x": 483,
+            "y": 529
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p023",
+          "name": {
+            "vi": "Canifa"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 595,
+            "y": 529
+          },
+          "bbox": [
+            595,
+            527,
+            596,
+            529
+          ],
+          "access": {
+            "x": 611,
+            "y": 499
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p024",
+          "name": {
+            "vi": "Lamer"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 651,
+            "y": 540
+          },
+          "bbox": [
+            651,
+            540,
+            651,
+            540
+          ],
+          "access": {
+            "x": 639,
+            "y": 501
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p025",
+          "name": {
+            "vi": "Couple TX"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 695,
+            "y": 540
+          },
+          "bbox": [
+            694,
+            540,
+            695,
+            541
+          ],
+          "access": {
+            "x": 699,
+            "y": 501
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p026",
+          "name": {
+            "vi": "OLV"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 751,
+            "y": 529
+          },
+          "bbox": [
+            750,
+            527,
+            751,
+            530
+          ],
+          "access": {
+            "x": 739,
+            "y": 495
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p027",
+          "name": {
+            "vi": "iBasic"
+          },
+          "aliases": [
+            "do lot"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 803,
+            "y": 518
+          },
+          "bbox": [
+            803,
+            518,
+            803,
+            518
+          ],
+          "access": {
+            "x": 803,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p028",
+          "name": {
+            "vi": "Joven"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 825,
+            "y": 518
+          },
+          "bbox": [
+            824,
+            517,
+            825,
+            518
+          ],
+          "access": {
+            "x": 825,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p029",
+          "name": {
+            "vi": "Marc"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 858,
+            "y": 527
+          },
+          "bbox": [
+            858,
+            526,
+            858,
+            527
+          ],
+          "access": {
+            "x": 857,
+            "y": 491
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p030",
+          "name": {
+            "vi": "Hapas"
+          },
+          "aliases": [
+            "tui xach"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 900,
+            "y": 527
+          },
+          "bbox": [
+            900,
+            526,
+            901,
+            527
+          ],
+          "access": {
+            "x": 925,
+            "y": 527
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p031",
+          "name": {
+            "vi": "Pucini"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 969,
+            "y": 527
+          },
+          "bbox": [
+            969,
+            526,
+            972,
+            527
+          ],
+          "access": {
+            "x": 949,
+            "y": 541
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p032",
+          "name": {
+            "vi": "Mắt Việt"
+          },
+          "aliases": [
+            "kinh mat",
+            "mat kinh"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 1013,
+            "y": 534
+          },
+          "bbox": [
+            1005,
+            531,
+            1016,
+            536
+          ],
+          "access": {
+            "x": 1013,
+            "y": 491
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p033",
+          "name": {
+            "vi": "Sline Fashion"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 1052,
+            "y": 535
+          },
+          "bbox": [
+            1051,
+            534,
+            1052,
+            535
+          ],
+          "access": {
+            "x": 1051,
+            "y": 491
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p034",
+          "name": {
+            "vi": "Elmich"
+          },
+          "aliases": [
+            "do gia dung",
+            "noi chao"
+          ],
+          "category": "goods",
+          "point": {
+            "x": 1088,
+            "y": 535
+          },
+          "bbox": [
+            1086,
+            535,
+            1089,
+            536
+          ],
+          "access": {
+            "x": 1107,
+            "y": 535
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p035",
+          "name": {
+            "vi": "Siêu thị AEON",
+            "en": "AEON Supermarket"
+          },
+          "aliases": [
+            "aeon",
+            "sieu thi aeon"
+          ],
+          "category": "supermarket",
+          "point": {
+            "x": 1150,
+            "y": 430
+          },
+          "bbox": [
+            1124,
+            262,
+            1527,
+            591
+          ],
+          "logoBox": [
+            1218,
+            412,
+            1396,
+            476
+          ],
+          "access": {
+            "x": 1151,
+            "y": 307
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p036",
+          "name": {
+            "vi": "Nhà vệ sinh (phía tây)",
+            "en": "Toilet (west)"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 523,
+            "y": 603
+          },
+          "bbox": [
+            523,
+            603,
+            523,
+            603
+          ],
+          "access": {
+            "x": 523,
+            "y": 577
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p037",
+          "name": {
+            "vi": "Nhà vệ sinh (giữa)",
+            "en": "Toilet (central)"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 851,
+            "y": 603
+          },
+          "bbox": [
+            851,
+            603,
+            851,
+            603
+          ],
+          "access": {
+            "x": 881,
+            "y": 567
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f2-p038",
+          "name": {
+            "vi": "Phòng mẹ & bé",
+            "en": "Baby care room"
+          },
+          "aliases": [],
+          "category": "baby-care",
+          "point": {
+            "x": 488,
+            "y": 600
+          },
+          "bbox": [
+            488,
+            600,
+            489,
+            600
+          ],
+          "access": {
+            "x": 491,
+            "y": 573
+          },
+          "landmark": false,
+          "review": "approved"
+        }
+      ],
+      "connectors": [
+        {
+          "id": "f2-c1",
+          "kind": "elevator",
+          "point": {
+            "x": 512,
+            "y": 301
+          },
+          "access": {
+            "x": 531,
+            "y": 339
+          },
+          "groupId": "TM1",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f2-c2",
+          "kind": "elevator",
+          "point": {
+            "x": 1072,
+            "y": 300
+          },
+          "access": {
+            "x": 1071,
+            "y": 313
+          },
+          "groupId": "TM2",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f2-c3",
+          "kind": "elevator",
+          "point": {
+            "x": 925,
+            "y": 611
+          },
+          "access": {
+            "x": 929,
+            "y": 599
+          },
+          "groupId": "TM3",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f2-c4",
+          "kind": "escalator",
+          "point": {
+            "x": 480,
+            "y": 424
+          },
+          "access": {
+            "x": 465,
+            "y": 421
+          },
+          "groupId": null,
+          "direction": "down",
+          "target": {
+            "floorId": "f1",
+            "connectorId": "f1-c4"
+          }
+        },
+        {
+          "id": "f2-c5",
+          "kind": "escalator",
+          "point": {
+            "x": 561,
+            "y": 378
+          },
+          "access": {
+            "x": 549,
+            "y": 377
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f3",
+            "connectorId": "f3-c4"
+          }
+        },
+        {
+          "id": "f2-c6",
+          "kind": "escalator",
+          "point": {
+            "x": 979,
+            "y": 391
+          },
+          "access": {
+            "x": 993,
+            "y": 383
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f3",
+            "connectorId": "f3-c7"
+          }
+        },
+        {
+          "id": "f2-c7",
+          "kind": "escalator",
+          "point": {
+            "x": 921,
+            "y": 472
+          },
+          "access": {
+            "x": 909,
+            "y": 471
+          },
+          "groupId": null,
+          "direction": "down",
+          "target": {
+            "floorId": "f1",
+            "connectorId": "f1-c6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "level": 3,
+      "name": {
+        "vi": "Tầng 3",
+        "en": "Floor 3"
+      },
+      "shortName": "3F",
+      "image": {
+        "src": "/maps/aeon-mall/floor-3.jpg",
+        "displaySrc": "/maps/aeon-mall/floor-3@2x.webp",
+        "width": 2000,
+        "height": 842
+      },
+      "metersPerPixel": 0.2,
+      "walkable": {
+        "cellSize": 2,
+        "cols": 1000,
+        "rows": 421,
+        "rle": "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"
+      },
+      "edits": [],
+      "pois": [
+        {
+          "id": "f3-p001",
+          "name": {
+            "vi": "Aeon Fantasy"
+          },
+          "aliases": [
+            "khu vui choi",
+            "tro choi"
+          ],
+          "category": "entertainment",
+          "point": {
+            "x": 368,
+            "y": 300
+          },
+          "bbox": [
+            106,
+            290,
+            378,
+            441
+          ],
+          "logoBox": [
+            142,
+            316,
+            218,
+            362
+          ],
+          "access": {
+            "x": 377,
+            "y": 397
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p002",
+          "name": {
+            "vi": "Kidzoona"
+          },
+          "aliases": [
+            "khu vui choi tre em"
+          ],
+          "category": "entertainment",
+          "point": {
+            "x": 368,
+            "y": 330
+          },
+          "bbox": [
+            106,
+            290,
+            377,
+            441
+          ],
+          "logoBox": [
+            236,
+            324,
+            350,
+            364
+          ],
+          "access": {
+            "x": 377,
+            "y": 397
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p003",
+          "name": {
+            "vi": "Molly Fantasy"
+          },
+          "aliases": [],
+          "category": "entertainment",
+          "point": {
+            "x": 368,
+            "y": 410
+          },
+          "bbox": [
+            106,
+            290,
+            377,
+            441
+          ],
+          "logoBox": [
+            136,
+            378,
+            222,
+            412
+          ],
+          "access": {
+            "x": 373,
+            "y": 413
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p004",
+          "name": {
+            "vi": "Dynalecx Paradise"
+          },
+          "aliases": [],
+          "category": "entertainment",
+          "point": {
+            "x": 368,
+            "y": 430
+          },
+          "bbox": [
+            364,
+            412,
+            368,
+            441
+          ],
+          "logoBox": [
+            236,
+            378,
+            348,
+            414
+          ],
+          "access": {
+            "x": 373,
+            "y": 429
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p005",
+          "name": {
+            "vi": "Cửu Vân Long Premium"
+          },
+          "aliases": [
+            "cuu van long"
+          ],
+          "category": "food",
+          "point": {
+            "x": 360,
+            "y": 470
+          },
+          "bbox": [
+            106,
+            447,
+            377,
+            623
+          ],
+          "logoBox": [
+            160,
+            458,
+            298,
+            580
+          ],
+          "access": {
+            "x": 377,
+            "y": 451
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p006",
+          "name": {
+            "vi": "Pepper Lunch"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 444,
+            "y": 337
+          },
+          "bbox": [
+            398,
+            317,
+            447,
+            349
+          ],
+          "access": {
+            "x": 389,
+            "y": 337
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p007",
+          "name": {
+            "vi": "Kohaku Sushi"
+          },
+          "aliases": [
+            "sushi"
+          ],
+          "category": "food",
+          "point": {
+            "x": 585,
+            "y": 320
+          },
+          "bbox": [
+            542,
+            291,
+            627,
+            351
+          ],
+          "access": {
+            "x": 537,
+            "y": 321
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p008",
+          "name": {
+            "vi": "Hachiban Ramen"
+          },
+          "aliases": [
+            "ramen",
+            "mi"
+          ],
+          "category": "food",
+          "point": {
+            "x": 675,
+            "y": 320
+          },
+          "bbox": [
+            632,
+            291,
+            719,
+            351
+          ],
+          "access": {
+            "x": 675,
+            "y": 357
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p009",
+          "name": {
+            "vi": "Quiches Ice Cream"
+          },
+          "aliases": [
+            "kem"
+          ],
+          "category": "food",
+          "point": {
+            "x": 744,
+            "y": 337
+          },
+          "bbox": [
+            741,
+            336,
+            747,
+            338
+          ],
+          "access": {
+            "x": 743,
+            "y": 317
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p010",
+          "name": {
+            "vi": "Groot"
+          },
+          "aliases": [],
+          "category": "entertainment",
+          "point": {
+            "x": 827,
+            "y": 340
+          },
+          "bbox": [
+            826,
+            338,
+            828,
+            341
+          ],
+          "access": {
+            "x": 833,
+            "y": 357
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p011",
+          "name": {
+            "vi": "Texas Chicken"
+          },
+          "aliases": [
+            "ga ran"
+          ],
+          "category": "food",
+          "point": {
+            "x": 884,
+            "y": 320
+          },
+          "bbox": [
+            879,
+            318,
+            897,
+            323
+          ],
+          "access": {
+            "x": 883,
+            "y": 357
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p012",
+          "name": {
+            "vi": "My Kingdom"
+          },
+          "aliases": [
+            "do choi"
+          ],
+          "category": "goods",
+          "point": {
+            "x": 967,
+            "y": 319
+          },
+          "bbox": [
+            967,
+            318,
+            968,
+            320
+          ],
+          "access": {
+            "x": 967,
+            "y": 357
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p013",
+          "name": {
+            "vi": "NShop Game Hobby"
+          },
+          "aliases": [
+            "do choi",
+            "game"
+          ],
+          "category": "goods",
+          "point": {
+            "x": 1048,
+            "y": 340
+          },
+          "bbox": [
+            1011,
+            290,
+            1085,
+            351
+          ],
+          "access": {
+            "x": 1075,
+            "y": 323
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p014",
+          "name": {
+            "vi": "tiNi Store"
+          },
+          "aliases": [],
+          "category": "entertainment",
+          "point": {
+            "x": 1169,
+            "y": 332
+          },
+          "bbox": [
+            1169,
+            332,
+            1169,
+            332
+          ],
+          "access": {
+            "x": 1169,
+            "y": 307
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p015",
+          "name": {
+            "vi": "Bigfun"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 444,
+            "y": 388
+          },
+          "bbox": [
+            443,
+            387,
+            444,
+            388
+          ],
+          "access": {
+            "x": 443,
+            "y": 371
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p016",
+          "name": {
+            "vi": "Kim Bảo Handmade"
+          },
+          "aliases": [],
+          "category": "goods",
+          "point": {
+            "x": 653,
+            "y": 466
+          },
+          "bbox": [
+            650,
+            465,
+            654,
+            467
+          ],
+          "access": {
+            "x": 653,
+            "y": 479
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p017",
+          "name": {
+            "vi": "Workshop Dexnol"
+          },
+          "aliases": [],
+          "category": "service",
+          "point": {
+            "x": 697,
+            "y": 466
+          },
+          "bbox": [
+            694,
+            465,
+            698,
+            466
+          ],
+          "access": {
+            "x": 697,
+            "y": 479
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p018",
+          "name": {
+            "vi": "Sugark"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 892,
+            "y": 373
+          },
+          "bbox": [
+            880,
+            373,
+            893,
+            384
+          ],
+          "access": {
+            "x": 877,
+            "y": 377
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p019",
+          "name": {
+            "vi": "Baa Baby"
+          },
+          "aliases": [
+            "do tre em"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 1081,
+            "y": 410
+          },
+          "bbox": [
+            1062,
+            376,
+            1099,
+            421
+          ],
+          "access": {
+            "x": 1093,
+            "y": 385
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p020",
+          "name": {
+            "vi": "Rabity"
+          },
+          "aliases": [
+            "do tre em"
+          ],
+          "category": "fashion",
+          "point": {
+            "x": 1081,
+            "y": 448
+          },
+          "bbox": [
+            1080,
+            447,
+            1081,
+            448
+          ],
+          "access": {
+            "x": 1057,
+            "y": 445
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p021",
+          "name": {
+            "vi": "ATZ Organic"
+          },
+          "aliases": [],
+          "category": "goods",
+          "point": {
+            "x": 1128,
+            "y": 400
+          },
+          "bbox": [
+            1128,
+            399,
+            1128,
+            400
+          ],
+          "access": {
+            "x": 1115,
+            "y": 401
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p022",
+          "name": {
+            "vi": "Poongsan & Boss"
+          },
+          "aliases": [],
+          "category": "fashion",
+          "point": {
+            "x": 1160,
+            "y": 388
+          },
+          "bbox": [
+            1160,
+            386,
+            1162,
+            388
+          ],
+          "access": {
+            "x": 1131,
+            "y": 369
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p023",
+          "name": {
+            "vi": "Deer Store"
+          },
+          "aliases": [],
+          "category": "goods",
+          "point": {
+            "x": 1140,
+            "y": 452
+          },
+          "bbox": [
+            1140,
+            452,
+            1140,
+            452
+          ],
+          "access": {
+            "x": 1119,
+            "y": 443
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p024",
+          "name": {
+            "vi": "tiNi World"
+          },
+          "aliases": [
+            "tini",
+            "khu vui choi tre em"
+          ],
+          "category": "entertainment",
+          "point": {
+            "x": 1240,
+            "y": 300
+          },
+          "bbox": [
+            1207,
+            260,
+            1541,
+            423
+          ],
+          "logoBox": [
+            1318,
+            282,
+            1446,
+            410
+          ],
+          "access": {
+            "x": 1201,
+            "y": 299
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p025",
+          "name": {
+            "vi": "Haidilao"
+          },
+          "aliases": [
+            "hai di lao",
+            "lau hai di lao",
+            "lau"
+          ],
+          "category": "food",
+          "point": {
+            "x": 1250,
+            "y": 450
+          },
+          "bbox": [
+            1208,
+            440,
+            1511,
+            622
+          ],
+          "logoBox": [
+            1290,
+            466,
+            1428,
+            514
+          ],
+          "access": {
+            "x": 1135,
+            "y": 429
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p026",
+          "name": {
+            "vi": "Xiang Xiang"
+          },
+          "aliases": [
+            "lau"
+          ],
+          "category": "food",
+          "point": {
+            "x": 1232,
+            "y": 577
+          },
+          "bbox": [
+            1152,
+            500,
+            1283,
+            623
+          ],
+          "access": {
+            "x": 1133,
+            "y": 489
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p027",
+          "name": {
+            "vi": "Shogun"
+          },
+          "aliases": [
+            "nuong"
+          ],
+          "category": "food",
+          "point": {
+            "x": 465,
+            "y": 526
+          },
+          "bbox": [
+            464,
+            525,
+            465,
+            526
+          ],
+          "access": {
+            "x": 465,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p028",
+          "name": {
+            "vi": "Gogi House"
+          },
+          "aliases": [
+            "nuong han quoc"
+          ],
+          "category": "food",
+          "point": {
+            "x": 626,
+            "y": 526
+          },
+          "bbox": [
+            625,
+            525,
+            626,
+            526
+          ],
+          "access": {
+            "x": 625,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p029",
+          "name": {
+            "vi": "Kichi-Kichi"
+          },
+          "aliases": [
+            "lau bang chuyen"
+          ],
+          "category": "food",
+          "point": {
+            "x": 734,
+            "y": 526
+          },
+          "bbox": [
+            733,
+            526,
+            734,
+            526
+          ],
+          "access": {
+            "x": 733,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p030",
+          "name": {
+            "vi": "City Game Plus"
+          },
+          "aliases": [],
+          "category": "entertainment",
+          "point": {
+            "x": 823,
+            "y": 524
+          },
+          "bbox": [
+            796,
+            498,
+            853,
+            538
+          ],
+          "access": {
+            "x": 795,
+            "y": 499
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p031",
+          "name": {
+            "vi": "The Pizza Company"
+          },
+          "aliases": [
+            "pizza"
+          ],
+          "category": "food",
+          "point": {
+            "x": 889,
+            "y": 524
+          },
+          "bbox": [
+            877,
+            516,
+            898,
+            527
+          ],
+          "access": {
+            "x": 889,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p032",
+          "name": {
+            "vi": "Crystal Jade"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 988,
+            "y": 526
+          },
+          "bbox": [
+            986,
+            525,
+            992,
+            527
+          ],
+          "access": {
+            "x": 987,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p033",
+          "name": {
+            "vi": "Snack Kingdom"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 1049,
+            "y": 526
+          },
+          "bbox": [
+            1047,
+            524,
+            1051,
+            528
+          ],
+          "access": {
+            "x": 1049,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p034",
+          "name": {
+            "vi": "Photo Time"
+          },
+          "aliases": [
+            "chup anh"
+          ],
+          "category": "entertainment",
+          "point": {
+            "x": 1110,
+            "y": 526
+          },
+          "bbox": [
+            1082,
+            498,
+            1138,
+            575
+          ],
+          "access": {
+            "x": 1109,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p035",
+          "name": {
+            "vi": "Nhà vệ sinh (phía tây)",
+            "en": "Toilet (west)"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 524,
+            "y": 605
+          },
+          "bbox": [
+            524,
+            605,
+            524,
+            606
+          ],
+          "access": {
+            "x": 517,
+            "y": 583
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p036",
+          "name": {
+            "vi": "Nhà vệ sinh (giữa)",
+            "en": "Toilet (central)"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 857,
+            "y": 605
+          },
+          "bbox": [
+            857,
+            605,
+            857,
+            605
+          ],
+          "access": {
+            "x": 855,
+            "y": 579
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f3-p037",
+          "name": {
+            "vi": "Phòng mẹ & bé",
+            "en": "Baby care room"
+          },
+          "aliases": [],
+          "category": "baby-care",
+          "point": {
+            "x": 488,
+            "y": 602
+          },
+          "bbox": [
+            488,
+            602,
+            488,
+            602
+          ],
+          "access": {
+            "x": 487,
+            "y": 573
+          },
+          "landmark": false,
+          "review": "approved"
+        }
+      ],
+      "connectors": [
+        {
+          "id": "f3-c1",
+          "kind": "elevator",
+          "point": {
+            "x": 510,
+            "y": 300
+          },
+          "access": {
+            "x": 519,
+            "y": 319
+          },
+          "groupId": "TM1",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f3-c2",
+          "kind": "elevator",
+          "point": {
+            "x": 1080,
+            "y": 299
+          },
+          "access": {
+            "x": 1079,
+            "y": 313
+          },
+          "groupId": "TM2",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f3-c3",
+          "kind": "elevator",
+          "point": {
+            "x": 930,
+            "y": 613
+          },
+          "access": {
+            "x": 927,
+            "y": 599
+          },
+          "groupId": "TM3",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f3-c4",
+          "kind": "escalator",
+          "point": {
+            "x": 562,
+            "y": 381
+          },
+          "access": {
+            "x": 575,
+            "y": 385
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f4",
+            "connectorId": "f4-c5"
+          }
+        },
+        {
+          "id": "f3-c5",
+          "kind": "escalator",
+          "point": {
+            "x": 521,
+            "y": 469
+          },
+          "access": {
+            "x": 529,
+            "y": 481
+          },
+          "groupId": null,
+          "direction": "down",
+          "target": {
+            "floorId": "f2",
+            "connectorId": "f2-c4"
+          }
+        },
+        {
+          "id": "f3-c6",
+          "kind": "escalator",
+          "point": {
+            "x": 926,
+            "y": 381
+          },
+          "access": {
+            "x": 925,
+            "y": 367
+          },
+          "groupId": null,
+          "direction": "down",
+          "target": {
+            "floorId": "f2",
+            "connectorId": "f2-c6"
+          }
+        },
+        {
+          "id": "f3-c7",
+          "kind": "escalator",
+          "point": {
+            "x": 993,
+            "y": 415
+          },
+          "access": {
+            "x": 993,
+            "y": 383
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f4",
+            "connectorId": "f4-c6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "level": 4,
+      "name": {
+        "vi": "Tầng 4",
+        "en": "Floor 4"
+      },
+      "shortName": "4F",
+      "image": {
+        "src": "/maps/aeon-mall/floor-4.jpg",
+        "displaySrc": "/maps/aeon-mall/floor-4@2x.webp",
+        "width": 2000,
+        "height": 842
+      },
+      "metersPerPixel": 0.2,
+      "walkable": {
+        "cellSize": 2,
+        "cols": 1000,
+        "rows": 421,
+        "rle": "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"
+      },
+      "edits": [],
+      "pois": [
+        {
+          "id": "f4-p001",
+          "name": {
+            "vi": "Galaxy Cinema"
+          },
+          "aliases": [
+            "galaxy",
+            "rap phim",
+            "xem phim"
+          ],
+          "category": "cinema",
+          "point": {
+            "x": 430,
+            "y": 420
+          },
+          "bbox": [
+            110,
+            286,
+            456,
+            547
+          ],
+          "logoBox": [
+            164,
+            348,
+            396,
+            482
+          ],
+          "access": {
+            "x": 381,
+            "y": 537
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p002",
+          "name": {
+            "vi": "Manwah Taiwanese Hotpot"
+          },
+          "aliases": [
+            "manwah",
+            "lau dai loan",
+            "lau"
+          ],
+          "category": "food",
+          "point": {
+            "x": 627,
+            "y": 322
+          },
+          "bbox": [
+            612,
+            319,
+            628,
+            325
+          ],
+          "access": {
+            "x": 627,
+            "y": 353
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p003",
+          "name": {
+            "vi": "Spicy Box"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 853,
+            "y": 315
+          },
+          "bbox": [
+            852,
+            314,
+            853,
+            315
+          ],
+          "access": {
+            "x": 853,
+            "y": 353
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p004",
+          "name": {
+            "vi": "Bonchon"
+          },
+          "aliases": [
+            "ga ran"
+          ],
+          "category": "food",
+          "point": {
+            "x": 941,
+            "y": 315
+          },
+          "bbox": [
+            940,
+            315,
+            942,
+            317
+          ],
+          "access": {
+            "x": 941,
+            "y": 353
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p005",
+          "name": {
+            "vi": "Miniso"
+          },
+          "aliases": [],
+          "category": "goods",
+          "point": {
+            "x": 1015,
+            "y": 315
+          },
+          "bbox": [
+            1014,
+            313,
+            1015,
+            315
+          ],
+          "access": {
+            "x": 1049,
+            "y": 313
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p006",
+          "name": {
+            "vi": "Minigood"
+          },
+          "aliases": [],
+          "category": "goods",
+          "point": {
+            "x": 1175,
+            "y": 324
+          },
+          "bbox": [
+            1174,
+            324,
+            1175,
+            324
+          ],
+          "access": {
+            "x": 1175,
+            "y": 301
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p007",
+          "name": {
+            "vi": "Shuyi"
+          },
+          "aliases": [
+            "tra sua"
+          ],
+          "category": "food",
+          "point": {
+            "x": 816,
+            "y": 384
+          },
+          "bbox": [
+            816,
+            384,
+            816,
+            385
+          ],
+          "access": {
+            "x": 815,
+            "y": 365
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p008",
+          "name": {
+            "vi": "Dairy Queen"
+          },
+          "aliases": [
+            "kem"
+          ],
+          "category": "food",
+          "point": {
+            "x": 880,
+            "y": 385
+          },
+          "bbox": [
+            880,
+            384,
+            881,
+            385
+          ],
+          "access": {
+            "x": 881,
+            "y": 365
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p009",
+          "name": {
+            "vi": "Pocket Tea Leaf"
+          },
+          "aliases": [
+            "tra"
+          ],
+          "category": "food",
+          "point": {
+            "x": 922,
+            "y": 378
+          },
+          "bbox": [
+            921,
+            378,
+            922,
+            379
+          ],
+          "access": {
+            "x": 921,
+            "y": 365
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p010",
+          "name": {
+            "vi": "Camellia Coffee & Tea"
+          },
+          "aliases": [
+            "ca phe",
+            "tra"
+          ],
+          "category": "food",
+          "point": {
+            "x": 951,
+            "y": 404
+          },
+          "bbox": [
+            950,
+            404,
+            951,
+            404
+          ],
+          "access": {
+            "x": 965,
+            "y": 417
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p011",
+          "name": {
+            "vi": "Igelato"
+          },
+          "aliases": [
+            "kem"
+          ],
+          "category": "food",
+          "point": {
+            "x": 948,
+            "y": 450
+          },
+          "bbox": [
+            946,
+            441,
+            950,
+            452
+          ],
+          "access": {
+            "x": 965,
+            "y": 439
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p012",
+          "name": {
+            "vi": "Siam Sugar"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 882,
+            "y": 465
+          },
+          "bbox": [
+            840,
+            444,
+            918,
+            478
+          ],
+          "access": {
+            "x": 867,
+            "y": 447
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p013",
+          "name": {
+            "vi": "Kem Tràng Tiền"
+          },
+          "aliases": [
+            "kem"
+          ],
+          "category": "food",
+          "point": {
+            "x": 808,
+            "y": 464
+          },
+          "bbox": [
+            807,
+            463,
+            809,
+            464
+          ],
+          "access": {
+            "x": 817,
+            "y": 463
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p014",
+          "name": {
+            "vi": "Smart RO"
+          },
+          "aliases": [],
+          "category": "goods",
+          "point": {
+            "x": 592,
+            "y": 466
+          },
+          "bbox": [
+            591,
+            464,
+            592,
+            466
+          ],
+          "access": {
+            "x": 591,
+            "y": 473
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p015",
+          "name": {
+            "vi": "Pokemon Mezastar"
+          },
+          "aliases": [],
+          "category": "entertainment",
+          "point": {
+            "x": 1135,
+            "y": 371
+          },
+          "bbox": [
+            1135,
+            370,
+            1135,
+            373
+          ],
+          "access": {
+            "x": 1135,
+            "y": 361
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p016",
+          "name": {
+            "vi": "Karofi"
+          },
+          "aliases": [],
+          "category": "goods",
+          "point": {
+            "x": 1143,
+            "y": 463
+          },
+          "bbox": [
+            1143,
+            462,
+            1144,
+            463
+          ],
+          "access": {
+            "x": 1143,
+            "y": 473
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p017",
+          "name": {
+            "vi": "Timezone"
+          },
+          "aliases": [
+            "khu vui choi",
+            "game"
+          ],
+          "category": "entertainment",
+          "point": {
+            "x": 1378,
+            "y": 440
+          },
+          "bbox": [
+            1225,
+            288,
+            1540,
+            513
+          ],
+          "logoBox": [
+            1262,
+            402,
+            1492,
+            472
+          ],
+          "access": {
+            "x": 1231,
+            "y": 489
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p018",
+          "name": {
+            "vi": "Lisa Nail Spa"
+          },
+          "aliases": [
+            "lam mong",
+            "nail"
+          ],
+          "category": "service",
+          "point": {
+            "x": 1292,
+            "y": 526
+          },
+          "bbox": [
+            1291,
+            525,
+            1292,
+            526
+          ],
+          "access": {
+            "x": 1231,
+            "y": 495
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p019",
+          "name": {
+            "vi": "Thai Express"
+          },
+          "aliases": [
+            "do thai"
+          ],
+          "category": "food",
+          "point": {
+            "x": 516,
+            "y": 530
+          },
+          "bbox": [
+            516,
+            530,
+            520,
+            532
+          ],
+          "access": {
+            "x": 517,
+            "y": 561
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p020",
+          "name": {
+            "vi": "KFC"
+          },
+          "aliases": [
+            "ga ran"
+          ],
+          "category": "food",
+          "point": {
+            "x": 607,
+            "y": 530
+          },
+          "bbox": [
+            607,
+            529,
+            609,
+            530
+          ],
+          "access": {
+            "x": 607,
+            "y": 493
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p021",
+          "name": {
+            "vi": "Cloud Pot"
+          },
+          "aliases": [
+            "lau"
+          ],
+          "category": "food",
+          "point": {
+            "x": 716,
+            "y": 530
+          },
+          "bbox": [
+            716,
+            528,
+            717,
+            530
+          ],
+          "access": {
+            "x": 717,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p022",
+          "name": {
+            "vi": "Chilli Thái"
+          },
+          "aliases": [
+            "do thai",
+            "chilli thai"
+          ],
+          "category": "food",
+          "point": {
+            "x": 861,
+            "y": 530
+          },
+          "bbox": [
+            861,
+            530,
+            861,
+            531
+          ],
+          "access": {
+            "x": 861,
+            "y": 493
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p023",
+          "name": {
+            "vi": "Pizza Hut"
+          },
+          "aliases": [
+            "pizza"
+          ],
+          "category": "food",
+          "point": {
+            "x": 1000,
+            "y": 530
+          },
+          "bbox": [
+            999,
+            529,
+            1000,
+            530
+          ],
+          "access": {
+            "x": 975,
+            "y": 495
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p024",
+          "name": {
+            "vi": "Fahasa"
+          },
+          "aliases": [
+            "nha sach",
+            "sach"
+          ],
+          "category": "goods",
+          "point": {
+            "x": 1118,
+            "y": 530
+          },
+          "bbox": [
+            1118,
+            527,
+            1119,
+            530
+          ],
+          "access": {
+            "x": 1119,
+            "y": 487
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p025",
+          "name": {
+            "vi": "Photo Objet"
+          },
+          "aliases": [
+            "chup anh"
+          ],
+          "category": "entertainment",
+          "point": {
+            "x": 460,
+            "y": 595
+          },
+          "bbox": [
+            458,
+            593,
+            477,
+            597
+          ],
+          "access": {
+            "x": 459,
+            "y": 567
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p026",
+          "name": {
+            "vi": "Nhà vệ sinh (phía tây)",
+            "en": "Toilet (west)"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 539,
+            "y": 599
+          },
+          "bbox": [
+            539,
+            599,
+            539,
+            599
+          ],
+          "access": {
+            "x": 529,
+            "y": 577
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f4-p027",
+          "name": {
+            "vi": "Nhà vệ sinh (giữa)",
+            "en": "Toilet (central)"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 857,
+            "y": 599
+          },
+          "bbox": [
+            857,
+            598,
+            857,
+            599
+          ],
+          "access": {
+            "x": 907,
+            "y": 591
+          },
+          "landmark": false,
+          "review": "approved"
+        }
+      ],
+      "connectors": [
+        {
+          "id": "f4-c1",
+          "kind": "elevator",
+          "point": {
+            "x": 514,
+            "y": 293
+          },
+          "access": {
+            "x": 581,
+            "y": 353
+          },
+          "groupId": "TM1",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f4-c2",
+          "kind": "elevator",
+          "point": {
+            "x": 1075,
+            "y": 292
+          },
+          "access": {
+            "x": 1075,
+            "y": 305
+          },
+          "groupId": "TM2",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f4-c3",
+          "kind": "elevator",
+          "point": {
+            "x": 930,
+            "y": 607
+          },
+          "access": {
+            "x": 937,
+            "y": 595
+          },
+          "groupId": "TM3",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f4-c4",
+          "kind": "escalator",
+          "point": {
+            "x": 490,
+            "y": 382
+          },
+          "access": {
+            "x": 479,
+            "y": 387
+          },
+          "groupId": null,
+          "direction": "down",
+          "target": {
+            "floorId": "f3",
+            "connectorId": "f3-c4"
+          }
+        },
+        {
+          "id": "f4-c5",
+          "kind": "escalator",
+          "point": {
+            "x": 565,
+            "y": 361
+          },
+          "access": {
+            "x": 581,
+            "y": 361
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f5",
+            "connectorId": "f5-c4"
+          }
+        },
+        {
+          "id": "f4-c6",
+          "kind": "escalator",
+          "point": {
+            "x": 983,
+            "y": 378
+          },
+          "access": {
+            "x": 997,
+            "y": 373
+          },
+          "groupId": null,
+          "direction": "down",
+          "target": {
+            "floorId": "f3",
+            "connectorId": "f3-c7"
+          }
+        },
+        {
+          "id": "f4-c7",
+          "kind": "escalator",
+          "point": {
+            "x": 1073,
+            "y": 470
+          },
+          "access": {
+            "x": 1089,
+            "y": 469
+          },
+          "groupId": null,
+          "direction": "up",
+          "target": {
+            "floorId": "f5",
+            "connectorId": "f5-c5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "level": 5,
+      "name": {
+        "vi": "Tầng 5",
+        "en": "Floor 5"
+      },
+      "shortName": "5F",
+      "image": {
+        "src": "/maps/aeon-mall/floor-5.jpg",
+        "displaySrc": "/maps/aeon-mall/floor-5@2x.webp",
+        "width": 2000,
+        "height": 842
+      },
+      "metersPerPixel": 0.2,
+      "walkable": {
+        "cellSize": 2,
+        "cols": 1000,
+        "rows": 421,
+        "rle": "1N4IL7kHL7kHL7kHL7kHL7gHMLgHMLgHMLgHMLkHLOUHCOAHCOAHCd8HIMgHI8UHI8UHBgQZxQcnwQcnwQcnwQcnwQcnwQcnwQcnwQcnwQcnwQcnwQcnwQcowAcpvwcqvgcrrAIEjQUrA1YBAwYDAlAIMCgGBA4DBgIDBQX1BKMCFzn1BKMCEz31BKMCET/1BKMCET/1BKMCET/1BKMCEz31BKMCEz31BKMCFAMBOfQEKw+RAQFXEQMBQPAEKxDoAREDAUDwBCsQ6AERAwFA8AQrEGkpAykqEUTyBCkQTAEcKQMpKhFE8gQWCQoQRwEEAwMDAgQOVSoRRPIEExAGEEcJAgkOVxANCxEcDRvzBA8XAhATDyMEDwMOVw4VBREZFRbwBBEqDRoCARgEFAMMVQ4uDwICHBTwBA8sBiUTBRkCC1UMMA0lEfAEDi0EKAwHHgMJVQoyCC0O8AQNWgcHIwMJVQdqDvAEC1wHAioCCFUGbA3wBAtcBwIrAwZVBmwN8AQLXAcCLAMFVQZtDPAECV4HAiwDBVUGbgvwBAleBwItAgVVBm8K8AQIXwcCLgMDVQZvCvAEB2AHAi4CBFUGbwrwBAZhBwIsBARVA3IK8AQIXwcCLwEEVQRxCvAECF8HAi8CA1UFcQnwBAhfBwIvAgNVBXEJ8AQIXwcCMAEDVQVxCfAEB2AHAjABA1UFcQnwBAdgBwIwAQNVBHIJ8AQHYAcCMAEDVQRyCfEEBmAHAjABA1UEcgnxBAZgBwIwAQNVBHIJ8gQFYAcCMAEDVQRyCfAEB2AHAjABA1UDcwnwBAhfBwIvAgNVBXEJ8AQIXwcCLwIDVQVxCfAECF8HAi8CA1UFcQnwBAdgBwIuBAJVBm8K8AQJXgcCLgQCVQZvCvAECV4HAi0CBVUGbwnxBAleBwIsAgZVBXAJ8QQJXgcCLAIGVQduCfEECF8HAisCB1UIawvxBAxbBwInBQhVCGoM8QQMWwcEJQUIVQloDvAEDFsICR8ECVUKZw7wBAstCiQLAQUHGQMKVQxmDPEEEScPHBgFFQMMVQ47AyIR8AQSFwUKEBcDARgCAgQQBQxVDjsIHRHwBBMSDAMUAgUBEgEfBQkGDlUOAgM2DhMR9AQXDWEME1UOAQ8BCCMNASP2BIkBARhVJyMw9QSjAVYnIzD1BKMBViciMfUEowFWKCAy9QSjAVYyB0H1BKMBAQQbAzUwB0H1BKgBGwMBBCw0B0H4BKUBGwMBBCw0AgMDQfQEYwGQAvQEYwE2AdkB9ARTAQcCBg4gCwcCzwH0BFsCAxMbEQQCzwH0BFkiDR/NAfQEVicGJM0B9AQLIQV3BCghUAecBQojA3kDKhxUBZ0FCSQDeQIsCwEIAQVWBJ0FCCUDeQIuCQEMWASdBQcmA3kCLwgBCloEnQUHJgN5AjEQWwSdBQYnA3kCMwxdBJ0FByYDeQI0Cl4EnQUHJgN5AjQKXgSdBQcmA3kCNwdeBJ0FByYDrwEKXQWdBQcmA68BCl0FnQUHJgOvAQpdBZ0FByYDrwEKXQWdBQcmA68BCl0FnQUHJgOvAQpdBZ0FByYDrwEKXQWdBQcmA68BCl0FnQUHJgOvAQpdBZ0FByYDrwEKXQWdBQcmA68BCl0FnQUHJgOvAQpdBZIFBgUHJgOvAQpdBZIFBgELHwqvAQpdBZIFEh8KrwEKXQWSBRIfCq8BCl0FkgUSHguvAQpdBZIFEh4LrwEKXQWTBREeC68BCl0FkwURHguvAQpdBZMFER4LrwEKXQXtA4MBIBQeC68BCl0F7QODASAUHguwAQldBe0DgwEILB4LswEG0gRABG0nBa8BCtEEBURoJQuoAQ7RBAVEaCULqAEOmgVoJQuoAQ7aBw7aBw7aBw7aBw/ZBxnPBxnPBxnPBxnPBxnPBxnPBxnPBxnPBwQIDPDMBw=="
+      },
+      "edits": [],
+      "pois": [
+        {
+          "id": "f5-p001",
+          "name": {
+            "vi": "Chả Cá Đế Vương"
+          },
+          "aliases": [
+            "cha ca"
+          ],
+          "category": "food",
+          "point": {
+            "x": 411,
+            "y": 350
+          },
+          "bbox": [
+            409,
+            349,
+            414,
+            351
+          ],
+          "access": {
+            "x": 411,
+            "y": 305
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p002",
+          "name": {
+            "vi": "Reski Hotpot"
+          },
+          "aliases": [
+            "lau"
+          ],
+          "category": "food",
+          "point": {
+            "x": 411,
+            "y": 422
+          },
+          "bbox": [
+            410,
+            421,
+            411,
+            422
+          ],
+          "access": {
+            "x": 459,
+            "y": 421
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p003",
+          "name": {
+            "vi": "Anrakutei"
+          },
+          "aliases": [
+            "nuong nhat"
+          ],
+          "category": "food",
+          "point": {
+            "x": 411,
+            "y": 505
+          },
+          "bbox": [
+            411,
+            502,
+            411,
+            505
+          ],
+          "access": {
+            "x": 437,
+            "y": 537
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p004",
+          "name": {
+            "vi": "Longwang"
+          },
+          "aliases": [
+            "lau"
+          ],
+          "category": "food",
+          "point": {
+            "x": 612,
+            "y": 317
+          },
+          "bbox": [
+            612,
+            316,
+            612,
+            317
+          ],
+          "access": {
+            "x": 611,
+            "y": 351
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p005",
+          "name": {
+            "vi": "ILA"
+          },
+          "aliases": [
+            "tieng anh",
+            "hoc tieng anh"
+          ],
+          "category": "service",
+          "point": {
+            "x": 849,
+            "y": 317
+          },
+          "bbox": [
+            848,
+            316,
+            849,
+            317
+          ],
+          "access": {
+            "x": 849,
+            "y": 351
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p006",
+          "name": {
+            "vi": "Sushi Way"
+          },
+          "aliases": [
+            "sushi"
+          ],
+          "category": "food",
+          "point": {
+            "x": 985,
+            "y": 317
+          },
+          "bbox": [
+            984,
+            314,
+            985,
+            317
+          ],
+          "access": {
+            "x": 985,
+            "y": 351
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p007",
+          "name": {
+            "vi": "QB House"
+          },
+          "aliases": [
+            "cat toc"
+          ],
+          "category": "service",
+          "point": {
+            "x": 1067,
+            "y": 330
+          },
+          "bbox": [
+            1066,
+            328,
+            1067,
+            330
+          ],
+          "access": {
+            "x": 1079,
+            "y": 355
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p008",
+          "name": {
+            "vi": "Lối lên hồ bơi tầng 6",
+            "en": "Way to rooftop pool (Floor 6)"
+          },
+          "aliases": [
+            "ho boi",
+            "be boi",
+            "pool"
+          ],
+          "category": "other",
+          "point": {
+            "x": 1122,
+            "y": 330
+          },
+          "bbox": [
+            1110,
+            318,
+            1134,
+            342
+          ],
+          "access": {
+            "x": 1125,
+            "y": 351
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p009",
+          "name": {
+            "vi": "Parc Hall"
+          },
+          "aliases": [],
+          "category": "event",
+          "point": {
+            "x": 1283,
+            "y": 309
+          },
+          "bbox": [
+            1283,
+            308,
+            1284,
+            309
+          ],
+          "access": {
+            "x": 1199,
+            "y": 351
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p010",
+          "name": {
+            "vi": "Workflow"
+          },
+          "aliases": [
+            "van phong",
+            "coworking"
+          ],
+          "category": "service",
+          "point": {
+            "x": 1230,
+            "y": 380
+          },
+          "bbox": [
+            1214,
+            262,
+            1524,
+            469
+          ],
+          "logoBox": [
+            1292,
+            382,
+            1380,
+            430
+          ],
+          "access": {
+            "x": 1209,
+            "y": 379
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p011",
+          "name": {
+            "vi": "Unity Fitness"
+          },
+          "aliases": [
+            "gym",
+            "phong tap"
+          ],
+          "category": "service",
+          "point": {
+            "x": 1290,
+            "y": 545
+          },
+          "bbox": [
+            1290,
+            544,
+            1291,
+            545
+          ],
+          "logoBox": [
+            1212,
+            516,
+            1352,
+            574
+          ],
+          "access": {
+            "x": 1201,
+            "y": 491
+          },
+          "landmark": true,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p012",
+          "name": {
+            "vi": "Atbay"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 826,
+            "y": 420
+          },
+          "bbox": [
+            825,
+            419,
+            826,
+            420
+          ],
+          "access": {
+            "x": 785,
+            "y": 419
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p013",
+          "name": {
+            "vi": "Dookki"
+          },
+          "aliases": [
+            "tokbokki",
+            "lau han quoc"
+          ],
+          "category": "food",
+          "point": {
+            "x": 912,
+            "y": 420
+          },
+          "bbox": [
+            911,
+            418,
+            913,
+            421
+          ],
+          "access": {
+            "x": 957,
+            "y": 419
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p014",
+          "name": {
+            "vi": "Meat & Meet (ki-ốt)",
+            "en": "Meat & Meet (kiosk)"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 1069,
+            "y": 463
+          },
+          "bbox": [
+            1068,
+            463,
+            1069,
+            463
+          ],
+          "access": {
+            "x": 1071,
+            "y": 473
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p015",
+          "name": {
+            "vi": "Ngõ Sài Gòn"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 507,
+            "y": 523
+          },
+          "bbox": [
+            476,
+            496,
+            543,
+            556
+          ],
+          "access": {
+            "x": 535,
+            "y": 539
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p016",
+          "name": {
+            "vi": "Sayaka"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 592,
+            "y": 523
+          },
+          "bbox": [
+            590,
+            522,
+            592,
+            523
+          ],
+          "access": {
+            "x": 591,
+            "y": 491
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p017",
+          "name": {
+            "vi": "Buffet Lẩu Lok Lok"
+          },
+          "aliases": [
+            "lau",
+            "lok lok"
+          ],
+          "category": "food",
+          "point": {
+            "x": 670,
+            "y": 523
+          },
+          "bbox": [
+            659,
+            519,
+            683,
+            527
+          ],
+          "access": {
+            "x": 689,
+            "y": 487
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p018",
+          "name": {
+            "vi": "Italiani's Pizza"
+          },
+          "aliases": [
+            "pizza"
+          ],
+          "category": "food",
+          "point": {
+            "x": 747,
+            "y": 523
+          },
+          "bbox": [
+            744,
+            521,
+            751,
+            525
+          ],
+          "access": {
+            "x": 741,
+            "y": 487
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p019",
+          "name": {
+            "vi": "Tian Long"
+          },
+          "aliases": [],
+          "category": "food",
+          "point": {
+            "x": 853,
+            "y": 525
+          },
+          "bbox": [
+            850,
+            522,
+            853,
+            529
+          ],
+          "access": {
+            "x": 853,
+            "y": 491
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p020",
+          "name": {
+            "vi": "Kombo Cơm Niêu Singapore"
+          },
+          "aliases": [
+            "com nieu"
+          ],
+          "category": "food",
+          "point": {
+            "x": 973,
+            "y": 536
+          },
+          "bbox": [
+            972,
+            533,
+            974,
+            540
+          ],
+          "access": {
+            "x": 973,
+            "y": 491
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p021",
+          "name": {
+            "vi": "Meat & Meet"
+          },
+          "aliases": [
+            "nuong"
+          ],
+          "category": "food",
+          "point": {
+            "x": 1062,
+            "y": 530
+          },
+          "bbox": [
+            1062,
+            530,
+            1063,
+            530
+          ],
+          "access": {
+            "x": 1063,
+            "y": 491
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p022",
+          "name": {
+            "vi": "Nhà vệ sinh (phía tây)",
+            "en": "Toilet (west)"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 519,
+            "y": 597
+          },
+          "bbox": [
+            519,
+            597,
+            519,
+            597
+          ],
+          "access": {
+            "x": 539,
+            "y": 567
+          },
+          "landmark": false,
+          "review": "approved"
+        },
+        {
+          "id": "f5-p023",
+          "name": {
+            "vi": "Nhà vệ sinh (giữa)",
+            "en": "Toilet (central)"
+          },
+          "aliases": [],
+          "category": "toilet",
+          "point": {
+            "x": 848,
+            "y": 597
+          },
+          "bbox": [
+            848,
+            596,
+            848,
+            597
+          ],
+          "access": {
+            "x": 897,
+            "y": 593
+          },
+          "landmark": false,
+          "review": "approved"
+        }
+      ],
+      "connectors": [
+        {
+          "id": "f5-c1",
+          "kind": "elevator",
+          "point": {
+            "x": 508,
+            "y": 297
+          },
+          "access": {
+            "x": 507,
+            "y": 313
+          },
+          "groupId": "TM1",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f5-c2",
+          "kind": "elevator",
+          "point": {
+            "x": 1068,
+            "y": 295
+          },
+          "access": {
+            "x": 1079,
+            "y": 355
+          },
+          "groupId": "TM2",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f5-c3",
+          "kind": "elevator",
+          "point": {
+            "x": 920,
+            "y": 606
+          },
+          "access": {
+            "x": 921,
+            "y": 593
+          },
+          "groupId": "TM3",
+          "direction": null,
+          "target": null
+        },
+        {
+          "id": "f5-c4",
+          "kind": "escalator",
+          "point": {
+            "x": 560,
+            "y": 382
+          },
+          "access": {
+            "x": 559,
+            "y": 367
+          },
+          "groupId": null,
+          "direction": "down",
+          "target": {
+            "floorId": "f4",
+            "connectorId": "f4-c5"
+          }
+        },
+        {
+          "id": "f5-c5",
+          "kind": "escalator",
+          "point": {
+            "x": 1061,
+            "y": 373
+          },
+          "access": {
+            "x": 1075,
+            "y": 373
+          },
+          "groupId": null,
+          "direction": "down",
+          "target": {
+            "floorId": "f4",
+            "connectorId": "f4-c6"
+          }
+        }
+      ]
+    }
+  ],
+  "qrAnchors": [
+    {
+      "code": "AEON1A",
+      "floorId": "f1",
+      "label": {
+        "vi": "Cửa A – Tầng 1",
+        "en": "Entrance A – Floor 1"
+      },
+      "point": {
+        "x": 505,
+        "y": 270
+      },
+      "access": {
+        "x": 513,
+        "y": 271
+      },
+      "facingDeg": -172.8749836510982,
+      "active": true
+    },
+    {
+      "code": "AEON1B",
+      "floorId": "f1",
+      "label": {
+        "vi": "Cửa B – Tầng 1",
+        "en": "Entrance B – Floor 1"
+      },
+      "point": {
+        "x": 784,
+        "y": 270
+      },
+      "access": {
+        "x": 793,
+        "y": 271
+      },
+      "facingDeg": -173.6598082540901,
+      "active": true
+    },
+    {
+      "code": "AEON1C",
+      "floorId": "f1",
+      "label": {
+        "vi": "Cửa C – Tầng 1",
+        "en": "Entrance C – Floor 1"
+      },
+      "point": {
+        "x": 755,
+        "y": 503
+      },
+      "access": {
+        "x": 761,
+        "y": 503
+      },
+      "facingDeg": 180,
+      "active": true
+    },
+    {
+      "code": "AEON1E",
+      "floorId": "f1",
+      "label": {
+        "vi": "Cửa E – Tầng 1",
+        "en": "Entrance E – Floor 1"
+      },
+      "point": {
+        "x": 307,
+        "y": 270
+      },
+      "access": {
+        "x": 303,
+        "y": 271
+      },
+      "facingDeg": -14.036243467926477,
+      "active": true
+    },
+    {
+      "code": "AEON1I",
+      "floorId": "f1",
+      "label": {
+        "vi": "Quầy thông tin – Tầng 1",
+        "en": "Information counter – Floor 1"
+      },
+      "point": {
+        "x": 448,
+        "y": 356
+      },
+      "access": {
+        "x": 447,
+        "y": 335
+      },
+      "facingDeg": 87.27368900609375,
+      "active": true
+    },
+    {
+      "code": "AEON2T",
+      "floorId": "f2",
+      "label": {
+        "vi": "Sảnh thang máy – Tầng 2",
+        "en": "Elevator lobby – Floor 2"
+      },
+      "point": {
+        "x": 512,
+        "y": 301
+      },
+      "access": {
+        "x": 531,
+        "y": 339
+      },
+      "facingDeg": -116.56505117707799,
+      "active": true
+    },
+    {
+      "code": "AEON3T",
+      "floorId": "f3",
+      "label": {
+        "vi": "Sảnh thang máy – Tầng 3",
+        "en": "Elevator lobby – Floor 3"
+      },
+      "point": {
+        "x": 510,
+        "y": 300
+      },
+      "access": {
+        "x": 519,
+        "y": 319
+      },
+      "facingDeg": -115.34617594194671,
+      "active": true
+    },
+    {
+      "code": "AEON4T",
+      "floorId": "f4",
+      "label": {
+        "vi": "Sảnh thang máy – Tầng 4",
+        "en": "Elevator lobby – Floor 4"
+      },
+      "point": {
+        "x": 514,
+        "y": 293
+      },
+      "access": {
+        "x": 581,
+        "y": 353
+      },
+      "facingDeg": -138.154842864792,
+      "active": true
+    },
+    {
+      "code": "AEON5T",
+      "floorId": "f5",
+      "label": {
+        "vi": "Sảnh thang máy – Tầng 5",
+        "en": "Elevator lobby – Floor 5"
+      },
+      "point": {
+        "x": 508,
+        "y": 297
+      },
+      "access": {
+        "x": 507,
+        "y": 313
+      },
+      "facingDeg": -86.42366562500266,
+      "active": true
+    }
+  ]
+}
