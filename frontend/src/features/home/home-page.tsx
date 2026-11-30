@@ -1,6 +1,8 @@
 'use client';
 
-import { ArrowRight, Building2, CheckCircle2, Navigation, QrCode, Search, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Building2, CheckCircle2, Navigation, QrCode, Search } from 'lucide-react';
+// ADMIN-LOCK: đang khoá admin (xem src/proxy.ts). Mở lại → bỏ comment 2 import dưới + khối link "Dành cho quản trị".
+// import { ShieldCheck } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useCallback, useState } from 'react';
@@ -13,7 +15,7 @@ import { ROUTES } from '@/constants/routes';
 import { QrScanner } from '@/features/qr/qr-scanner';
 import { useBuildingsQuery } from '@/hooks/queries/use-building-queries';
 import { useI18n } from '@/i18n/i18n-provider';
-import { publicEnv } from '@/lib/env';
+// import { publicEnv } from '@/lib/env';
 
 /** Hình minh hoạ: điện thoại hiển thị mũi tên chỉ đường. */
 function HeroArt() {
@@ -138,12 +140,14 @@ export function HomePage() {
         </ul>
       </section>
 
+      {/* ADMIN-LOCK: link vào khu quản trị — bỏ comment khi mở lại admin.
       {publicEnv.enableAdmin && (
         <Link href={ROUTES.admin.root} className="flex items-center gap-1.5 self-center text-sm font-semibold text-muted hover:text-brand">
           <ShieldCheck className="size-4" aria-hidden="true" />
           {m.home.adminLink}
         </Link>
       )}
+      */}
 
       <Modal
         open={scannerOpen}
